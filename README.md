@@ -72,11 +72,13 @@
 ---
 
 ## GitHub Stats
-
 <p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Crist0ff&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Crist0ff&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Crist0ff&theme=tokyonight" alt="Repos per language" />
 </p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Crist0ff&theme=tokyonight" alt="GitHub Summary" />
+</p>
+
 
 ---
 
