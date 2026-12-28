@@ -5,8 +5,8 @@
 </p>
 
 [![WEEIA PŁ](https://img.shields.io/badge/WEEIA-Lodz_Univ._of_Technology-EC4899?style=for-the-badge)](https://weeia.p.lodz.pl/)
-[![Focus](https://img.shields.io/badge/Focus-Low--Level+%26+GameDev-8B5CF6?style=for-the-badge)](#about-me)
-[![Status](https://img.shields.io/badge/Coming_Soon-POSIX_Signals+%26+AI-10B981?style=for-the-badge)](#coming-soon--in-progress)
+[![Focus](https://img.shields.io/badge/Focus-Low--Level%20%26%20GameDev-8B5CF6?style=for-the-badge)](#about-me)
+[![Status](https://img.shields.io/badge/Coming_Soon-POSIX%20Signals%20%26%20AI-10B981?style=for-the-badge)](#coming-soon--in-progress)
 
 ---
 
@@ -19,18 +19,20 @@
 
 ---
 
-## Tech Stack
+<h2 align="center">Tech Stack</h2>
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-111827?style=for-the-badge&logo=unity&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
-![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
-![Linux](https://img.shields.io/badge/POSIX%20%2F%20Linux-F59E0B?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<div align="center">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Unity-111827?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
+  <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake" />
+  <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32" />
+  <img src="https://img.shields.io/badge/POSIX%20%2F%20Linux-F59E0B?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</div>
 
 ---
 
